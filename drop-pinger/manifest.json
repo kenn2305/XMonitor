@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Stake Drop Pinger",
+  "version": "1.0.0",
+  "description": "Doc trang thai It's All at Stake drop khi mo link /p/, ping (chuong + banner) khi active.",
+  "host_permissions": ["https://itsallatstake.com/*"],
+  "content_scripts": [
+    {
+      "matches": ["https://itsallatstake.com/p/*"],
+      "run_at": "document_start",
+      "js": ["content.js"]
+    }
+  ]
+}

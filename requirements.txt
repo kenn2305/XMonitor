@@ -1,0 +1,7 @@
+aiohttp>=3.9.0
+aiohttp_socks>=0.8.4
+aiofiles>=23.2.1
+rich>=13.7.0
+python-dotenv>=1.0.0
+opencv-python>=4.8.0
+zxing-cpp>=3.0.0

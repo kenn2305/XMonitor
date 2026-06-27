@@ -1,0 +1,30 @@
+============================================================
+  X COOKIE EXPORT — Hướng dẫn cài
+============================================================
+
+!!! KHÔNG bấm đúp (double-click) vào các file .js / .html / .json !!!
+Bấm đúp popup.js sẽ ra lỗi "Windows Script Host" — đó là do Windows
+tưởng nhầm là script. File KHÔNG hỏng, chỉ là chạy sai cách.
+
+Đây là EXTENSION cho trình duyệt Chrome, phải NẠP VÀO CHROME:
+
+CÁCH CÀI
+--------
+1. Giải nén thư mục này ra (giữ nguyên 3 file bên trong).
+2. Mở Chrome, gõ vào thanh địa chỉ:  chrome://extensions
+3. Bật "Developer mode" (Chế độ nhà phát triển) — góc trên bên phải.
+4. Bấm "Load unpacked" (Tải tiện ích đã giải nén).
+5. Chọn THƯ MỤC "x-cookie-export" này (chọn cả thư mục, không chọn file lẻ).
+6. Extension xuất hiện — ghim icon lên thanh công cụ cho dễ bấm.
+
+CÁCH DÙNG
+---------
+1. Mở 1 tab vào  x.com  và ĐĂNG NHẬP tài khoản cần lấy cookie.
+2. Bấm icon extension "X Cookie Export".
+3. Bấm nút "Copy JSON" → nó copy sẵn auth_token + ct0.
+4. Dán chuỗi đó vào tool (file sessions/default_cookies.json).
+
+LƯU Ý
+-----
+- Phải dùng trình duyệt Chrome (hoặc Edge/Brave nhân Chromium).
+- Nếu báo "không thấy cookie": kiểm tra đã đăng nhập x.com chưa, rồi bấm lại.

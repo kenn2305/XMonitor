@@ -1,0 +1,25 @@
+# ─── Bí mật / cấu hình riêng (KHÔNG đẩy lên git) ───
+.env
+proxies.txt
+telegram.txt
+bots.txt
+accounts_recent.txt
+accounts.db
+sessions/
+x_account.txt
+account.txt
+
+# ─── Dữ liệu sinh ra khi chạy ───
+downloads/
+*.log
+
+# ─── Build artifacts (nặng, vượt giới hạn GitHub) ───
+build/
+dist/
+*.exe
+*.zip
+*.spec~
+
+# ─── Python ───
+__pycache__/
+*.pyc

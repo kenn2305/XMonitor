@@ -1,0 +1,25 @@
+# Danh sách domain mirror Stake — ĐỒNG BỘ NGUYÊN VĂN từ JS gốc của playstake.fans
+# (mảng mirror trong chunk pages/drop). Tool health-check (HEAD /_api/graphql,
+# đúng tín hiệu chấm xanh/đỏ của trang) và chọn domain ĐANG ONLINE đầu tiên để
+# dựng link  <domain>?drop=<CODE>  — y hệt link trong ô của trang.
+# - Mỗi dòng 1 domain (không kèm https://). Dòng bắt đầu '#' là chú thích.
+# - Thứ tự = độ ưu tiên chọn. DROP_TARGET_DOMAIN (mặc định stake.ceo) tự lên đầu.
+# - Stake đổi/đẻ domain mới → cập nhật lại list này cho khớp trang.
+# - Nếu KHÔNG domain nào online → tool tự mở thẳng link playstake nguồn.
+stake.com
+stake.ac
+stake.games
+stake.bet
+stake.pet
+stake1001.com
+stake1002.com
+stake1003.com
+stake1017.com
+stake1022.com
+stake.mba
+stake.jp
+stake.bz
+staketr.com
+stake.ceo
+stake.krd
+stake1039.com

@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <style>
+    body { width: 320px; margin: 0; padding: 14px; font-family: "Segoe UI", Arial, sans-serif;
+           background: #15202b; color: #e7e9ea; font-size: 13px; }
+    h1 { font-size: 15px; margin: 0 0 4px; }
+    .sub { color: #8b98a5; font-size: 11px; margin-bottom: 12px; }
+    .field { margin-bottom: 10px; }
+    .label { font-weight: 600; color: #1d9bf0; margin-bottom: 3px; }
+    .val { word-break: break-all; background: #1e2732; border: 1px solid #38444d;
+           border-radius: 6px; padding: 6px 8px; font-family: Consolas, monospace; font-size: 11px;
+           max-height: 56px; overflow: auto; }
+    button { width: 100%; padding: 9px; margin-top: 6px; border: 0; border-radius: 8px;
+             background: #1d9bf0; color: #fff; font-weight: 600; font-size: 13px; cursor: pointer; }
+    button.alt { background: #2f3b47; }
+    button:active { opacity: .8; }
+    #status { text-align: center; margin-top: 8px; font-size: 12px; min-height: 16px; }
+    .ok { color: #00ba7c; } .err { color: #f4212e; }
+  </style>
+</head>
+<body>
+  <h1>X Cookie Export</h1>
+  <div class="sub">Cookie của tài khoản X đang đăng nhập — dán vào XMonitor.</div>
+
+  <div class="field">
+    <div class="label">auth_token</div>
+    <div class="val" id="auth_token">…</div>
+  </div>
+  <div class="field">
+    <div class="label">ct0</div>
+    <div class="val" id="ct0">…</div>
+  </div>
+
+  <button id="copyJson">📋 Copy JSON (dán vào tool)</button>
+  <button id="copyAuth" class="alt">Copy auth_token</button>
+  <button id="copyCt0" class="alt">Copy ct0</button>
+  <div id="status"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

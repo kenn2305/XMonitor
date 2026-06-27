@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "X Cookie Export — XMonitor",
+  "version": "1.0",
+  "description": "Lấy auth_token + ct0 của X (đang đăng nhập) để dán vào XMonitor.",
+  "permissions": ["cookies"],
+  "host_permissions": [
+    "*://x.com/*",
+    "*://*.x.com/*",
+    "*://twitter.com/*",
+    "*://*.twitter.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "X Cookie Export"
+  }
+}
